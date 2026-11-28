@@ -1,0 +1,2385 @@
+[
+  {
+    "id": 1,
+    "name": "FK3",
+    "collection": "ARM SLEEVES",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#f0f0f8",
+      "#787880"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "FK4",
+    "collection": "ARM SLEEVES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#505050"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "EJ1",
+    "collection": "BELT",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#b8b8b8"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "EJ2",
+    "collection": "BELT",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8e8"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "EJ3",
+    "collection": "BELT",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#000000",
+      "#e0e0e0"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "EJ4",
+    "collection": "BELT",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#181818",
+      "#f04800",
+      "#d8d8d8"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "EJ6",
+    "collection": "BELT",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#181818"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "EA2",
+    "collection": "CAPS",
+    "images": [
+      "EA2-White.png",
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8f0",
+      "#f04820"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "EA3",
+    "collection": "CAPS",
+    "images": [
+      "3.png",
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e8e8f0",
+      "#18a060",
+      "#98c8f8"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "EA4",
+    "collection": "CAPS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#101010"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "EA6",
+    "collection": "CAPS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#204090",
+      "#b81010"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "EA7",
+    "collection": "CAPS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#282828",
+      "#a0a8a8",
+      "#58a088"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "EA13",
+    "collection": "CAPS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#005088"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "EA14",
+    "collection": "CAPS",
+    "images": [
+      "3.png",
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e0e0e8",
+      "#0850c0",
+      "#a82020"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "EB2",
+    "collection": "CAPS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#181818",
+      "#081840",
+      "#e8e8f0"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "EB4",
+    "collection": "CAPS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8f0f8"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "EC2",
+    "collection": "CAPS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#304040"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "FA3",
+    "collection": "CAPS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#c0c0c8",
+      "#c0c0c8",
+      "#c0c0c0"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "FA101",
+    "collection": "CAPS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e04000",
+      "#0848c0"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "FA201",
+    "collection": "CAPS",
+    "images": [
+      "2.png",
+      "1.png",
+      "3.png"
+    ],
+    "colors": [
+      "#f0f0f0",
+      "#787878",
+      "#e8e8e8"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "FA501",
+    "collection": "CAPS",
+    "images": [
+      "FA501-Green.png",
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8e8",
+      "#70a0d8"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "CLUB COVERS",
+    "collection": "CLUB COVERS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#e8f0f0",
+      "#e0e0e0",
+      "#e8e8f0"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "EF51",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#181818",
+      "#c81800",
+      "#d000a0",
+      "#f8f8f8"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "EF52",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#888888",
+      "#e07820",
+      "#d81090"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "EF53",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#001070",
+      "#0800d8",
+      "#006028",
+      "#600070"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "EF54",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#60a898",
+      "#d87860",
+      "#e06870"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "EF55",
+    "collection": "E-SERIES",
+    "images": [
+      "3.png",
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e8e8f0",
+      "#003888",
+      "#a8c8e0"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "EF56",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c8c8c8"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "EF58",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#002070"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "EF59",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#001070",
+      "#007018",
+      "#d85000"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "EF60",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#b0b8c0"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "EF61",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#b0a8d8"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "EF62",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#9898a0"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "EF63",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#98a078"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "EF65",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#303838"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "EF66",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0d8d8"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "EF68",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#a80010",
+      "#886040",
+      "#7098b0",
+      "#c82820"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "EF69",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#987058"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "EF71",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e89090"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "EF74",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#90a8b0"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "EF77",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#687070"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "EF78",
+    "collection": "E-SERIES",
+    "images": [
+      "3.png",
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e0e0f0",
+      "#d83838",
+      "#98d0d0"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "EF83",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#181820"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "EF84",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0e0e8"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "EF85",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#283838"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "EF87",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#b85060"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "EF88",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#f0f0c0",
+      "#002028"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "EF89",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0e0f0"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "EF90",
+    "collection": "E-SERIES",
+    "images": [
+      "EF90.png",
+      "1.png"
+    ],
+    "colors": [
+      "#181820",
+      "#c8c8d0"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "EF91",
+    "collection": "E-SERIES",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#101010",
+      "#d0d0d8"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "EF94",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#6090b8",
+      "#487098",
+      "#7098c0",
+      "#d88888"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "EF95",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#88b0b0"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "EF97",
+    "collection": "E-SERIES",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#d8d8d8",
+      "#d0d0d0"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "EF98",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#101030"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "EF100",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#b8d080"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "EF101",
+    "collection": "E-SERIES",
+    "images": [
+      "EF101.png"
+    ],
+    "colors": [
+      "#101830"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "EF104",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d8d8e0"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "EF106",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0d0d0"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "EF107",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#a87078",
+      "#287050"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "EF109",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#d04850",
+      "#102888"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "EF111",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8c0c0"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "EF112",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#80c8b8"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "EF113",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#101838"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "EF116",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#909090"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "EF120",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d8d8e0"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "EF122",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#103820",
+      "#e0e0e0"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "EF123",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e0e0e0",
+      "#d8d8d8"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "EF126",
+    "collection": "E-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d8d8e0"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "EFMSAM",
+    "collection": "EFMSAM",
+    "images": [
+      "6.png",
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png",
+      "5.png",
+      "7.png",
+      "8.png",
+      "9.png"
+    ],
+    "colors": [
+      "#e0e0e0",
+      "#187058",
+      "#b89878",
+      "#606870",
+      "#98b8a8",
+      "#d8d8d8",
+      "#a00820",
+      "#d0d0d0",
+      "#d8d8d8"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "EFWSAM",
+    "collection": "EFWSAM",
+    "images": [
+      "5.png",
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#181818",
+      "#d0d8d0",
+      "#185848",
+      "#285068",
+      "#e8d8d0"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "FFW3",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c02050"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "FF302",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d05018"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "FF303",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0e0e8"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "FF305",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e0e8e8",
+      "#e0e0e8"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "FF306",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#a8b8c0",
+      "#d0b0c0"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "FF307",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c06880"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "FF308",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#58c090"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "FF309",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#186868"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "FF312",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#c0c8d0",
+      "#b8c0d0"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "FF313",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#98a8a0",
+      "#f05878"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "FF314",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#181818",
+      "#d8d8e0"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "FF315",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#687078",
+      "#707080",
+      "#607080"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "FF316",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c0d8d8"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "FF317",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0e0e8"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "FF318",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8f0"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "FF319",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#a8a8a8",
+      "#00b810"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "FF320",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e8e8f0",
+      "#e8e8e8"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "FF321",
+    "collection": "F-SERIES",
+    "images": [
+      "2.png",
+      "1.png",
+      "3.png"
+    ],
+    "colors": [
+      "#181818",
+      "#709888",
+      "#101010"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "FF322",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#80d0e8",
+      "#50c8b8",
+      "#e81820",
+      "#0848d8"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "FF323",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#d8e0e8",
+      "#f85808",
+      "#e80810",
+      "#f8d008"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "FF324",
+    "collection": "F-SERIES",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8f0",
+      "#384868"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "FF325",
+    "collection": "F-SERIES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#306840",
+      "#f8c808"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Glove1",
+    "collection": "GLOVES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e0e0e0",
+      "#e8e8e8"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "EL3",
+    "collection": "GLOVES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#000000"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "EL5",
+    "collection": "GLOVES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0e0e0"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "EU21",
+    "collection": "GOLF BAGS",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#683010",
+      "#181818"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "EU22",
+    "collection": "GOLF BAGS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#284028",
+      "#783818"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "EU23",
+    "collection": "GOLF BAGS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#1880d0"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "EU24",
+    "collection": "GOLF BAGS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#001050"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "EFK3",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0d0d0"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "EFK4",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0d0c8"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "EFK5",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c8c8c8"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "EFK8",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0d0c8"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "KNG3",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8e8"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "KNG4",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8f0f0"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "KNG5",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8f0"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "KNG6",
+    "collection": "KIDS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8f0"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "EN2",
+    "collection": "PANTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#383838"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "EN3",
+    "collection": "PANTS",
+    "images": [
+      "2.png",
+      "1.png",
+      "3.png"
+    ],
+    "colors": [
+      "#e8e8e8",
+      "#784810",
+      "#101820"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "EN4",
+    "collection": "PANTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#284070",
+      "#404040"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "EN5",
+    "collection": "PANTS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#204028",
+      "#505050",
+      "#684000"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "EN6",
+    "collection": "PANTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#183828",
+      "#906018"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "EN7",
+    "collection": "PANTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#d0d0d0",
+      "#204028"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "EN8",
+    "collection": "PANTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#181818"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "EN9",
+    "collection": "PANTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#282828"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "EN10",
+    "collection": "PANTS",
+    "images": [
+      "3.png",
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#181818",
+      "#d0d0d0",
+      "#505050"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "EN11",
+    "collection": "PANTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#707070"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "EN12",
+    "collection": "PANTS",
+    "images": [
+      "3.png",
+      "1.png",
+      "2.png",
+      "4.png"
+    ],
+    "colors": [
+      "#303030",
+      "#905018",
+      "#d0d0d0",
+      "#101838"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "EN13",
+    "collection": "PANTS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#286030",
+      "#1870a0",
+      "#a84010",
+      "#102858"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "EN15",
+    "collection": "PANTS",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#181818",
+      "#000850"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "EN17",
+    "collection": "PANTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c8b8a0"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "ENSAM02",
+    "collection": "PANTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#182038"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "ENK1",
+    "collection": "PANTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#d8d8d8",
+      "#181818"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "EW17",
+    "collection": "POUCH",
+    "images": [
+      "2.png",
+      "1.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#e8e8e0",
+      "#504838",
+      "#404048",
+      "#181818"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "EW18",
+    "collection": "POUCH",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png",
+      "5.png"
+    ],
+    "colors": [
+      "#e0e0e0",
+      "#786858",
+      "#a87018",
+      "#182838",
+      "#285840"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "EW19",
+    "collection": "POUCH",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#685838"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "EW20",
+    "collection": "POUCH",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#101010",
+      "#404848"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "EW21",
+    "collection": "POUCH",
+    "images": [
+      "2.png",
+      "1.png",
+      "3.png"
+    ],
+    "colors": [
+      "#181818",
+      "#285840",
+      "#d0d0d8"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "EW22",
+    "collection": "POUCH",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#585078",
+      "#285840"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "EW23",
+    "collection": "POUCH",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#382018",
+      "#103018",
+      "#283838"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "EW24",
+    "collection": "POUCH",
+    "images": [
+      "2.png",
+      "1.png",
+      "3.png",
+      "4.png",
+      "5.png"
+    ],
+    "colors": [
+      "#101018",
+      "#583020",
+      "#c8c8c0",
+      "#70b898",
+      "#a0a098"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "EW25",
+    "collection": "POUCH",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#804828"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "E01",
+    "collection": "SHOES",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#181818",
+      "#505050"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "E012",
+    "collection": "SHOES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0e0e0"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "E013",
+    "collection": "SHOES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#b0b0b0"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "E014",
+    "collection": "SHOES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c0c0c0"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "E015",
+    "collection": "SHOES",
+    "images": [
+      "2.png",
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8e8",
+      "#a0a0a0"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "E016",
+    "collection": "SHOES",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e8e8e8",
+      "#888890"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "E017",
+    "collection": "SHOES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e0e0e0"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "E019",
+    "collection": "SHOES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d8d8e0"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "E020",
+    "collection": "SHOES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d8d8d8"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "E021",
+    "collection": "SHOES",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c8c8d0"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "EM2",
+    "collection": "SHORTS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png"
+    ],
+    "colors": [
+      "#202020",
+      "#88a8e0",
+      "#58c018",
+      "#e8e8f0"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "EM3",
+    "collection": "SHORTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#202020",
+      "#d0d0d8"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "EM4",
+    "collection": "SHORTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#202020",
+      "#787880"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "EM5",
+    "collection": "SHORTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e0e0e0",
+      "#f8e890"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "EM6",
+    "collection": "SHORTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#282850",
+      "#304048"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "EM7",
+    "collection": "SHORTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#202860",
+      "#d8c8c0"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "EL4",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#283030"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "ETSAM03",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#b89878"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "ETSAM02",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#68b8a8",
+      "#d81878"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "RB1",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#202020",
+      "#202020"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "FS1",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#181818",
+      "#101010",
+      "#181818"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "ES2",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#105010"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "ES3",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#183068",
+      "#884020",
+      "#204030"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "ET1",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#181818",
+      "#080810"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "ET2",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#d00828",
+      "#686868"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "EET4",
+    "collection": "STAND BAGS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e0e0d8",
+      "#a8a8a0"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "EV4",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#c8d0e0",
+      "#c8d0e0"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "EV5",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#101018"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "EV6",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d89068"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "EV7",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#889078"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "EV8",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#f8d058"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "EV9",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#f87828"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "EV11",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#00a8f8"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "EV12",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d07850"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "EV13",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#8890a8"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "EV15",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#0090e8"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "EV18",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#080808"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "EV19",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#0080d0"
+    ]
+  },
+  {
+    "id": 171,
+    "name": "EV21",
+    "collection": "UMBRELLA",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d8c0e0"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "EE2",
+    "collection": "VEST",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png"
+    ],
+    "colors": [
+      "#202020",
+      "#203048",
+      "#f8f8f8"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "EE3",
+    "collection": "VEST",
+    "images": [
+      "1.png",
+      "2.png",
+      "3.png",
+      "4.png",
+      "5.png"
+    ],
+    "colors": [
+      "#202020",
+      "#f0f0f0",
+      "#687078",
+      "#203048",
+      "#0038d0"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "EE4",
+    "collection": "VEST",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#181818",
+      "#d8d8d8"
+    ]
+  },
+  {
+    "id": 175,
+    "name": "VEST1",
+    "collection": "VEST",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#208858"
+    ]
+  },
+  {
+    "id": 176,
+    "name": "VEST2",
+    "collection": "VEST",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8e8"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "VEST3",
+    "collection": "VEST",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#e8e8e8"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "WEM2",
+    "collection": "WOMEN SKIRT",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0b0b8"
+    ]
+  },
+  {
+    "id": 179,
+    "name": "WEM3",
+    "collection": "WOMEN SKIRT",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0d0d0"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "WEM4",
+    "collection": "WOMEN SKIRT",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#686878",
+      "#c0c8d0"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "WEM5",
+    "collection": "WOMEN SKIRT",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#d8d8d8",
+      "#202028"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "WEM6",
+    "collection": "WOMEN SKIRT",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#2070b8"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "FFW2",
+    "collection": "WOMEN SHIRTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#e85880",
+      "#507028"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "FFW3",
+    "collection": "WOMEN SHIRTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d83878"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "EFW1",
+    "collection": "WOMEN SHIRTS",
+    "images": [
+      "1.png",
+      "2.png"
+    ],
+    "colors": [
+      "#104818",
+      "#707878"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "EFW3",
+    "collection": "WOMEN SHIRTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0b8d0"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "EFW4",
+    "collection": "WOMEN SHIRTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#c0c0c8"
+    ]
+  },
+  {
+    "id": 188,
+    "name": "EFW6",
+    "collection": "WOMEN SHIRTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#d0d0d0"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "EFW8",
+    "collection": "WOMEN SHIRTS",
+    "images": [
+      "1.png"
+    ],
+    "colors": [
+      "#181818"
+    ]
+  }
+]

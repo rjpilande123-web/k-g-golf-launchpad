@@ -1,109 +1,175 @@
-import { useState } from "react";
-import { Heart } from "lucide-react";
-import { Link, useSearchParams } from "react-router-dom";
+
+import { Link } from "react-router-dom";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import productsData from "@/data/products.json";
-import imageMap from "@/lib/productImages";
+import productsData from "@/data/productlist.json";
+import productBackground from "@/assets/images/product-background.png";
+
+
+const collections = [
+  { label: "Arm Sleeves", collection: "Arm Sleeves", href: "/products/arm-sleeves" },
+  { label: "Belt", collection: "Belt", href: "/products/belt" },
+  { label: "Caps", collection: "Caps", href: "/products/caps" },
+  { label: "Club Covers", collection: "CLUB COVERS", href: "/products/club-covers" },
+  { label: "E-Series", collection: "E-SERIES", href: "/products/e-series" },
+  { label: "EFMSAM", collection: "EFMSAM", href: "/products/efmsam" },
+  { label: "EFWSAM", collection: "EFWSAM", href: "/products/efwsam" },
+  { label: "F-Series", collection: "F-SERIES", href: "/products/f-series" },
+  { label: "Gloves", collection: "Gloves", href: "/products/gloves" },
+  { label: "Golf Bags", collection: "Golf Bags", href: "/products/golf-bags" },
+  { label: "Kids", collection: "Kids", href: "/products/kids" },
+  { label: "Pants", collection: "Pants", href: "/products/pants" },
+  { label: "Pouch", collection: "Pouch", href: "/products/pouch" },
+  { label: "Shoes", collection: "Shoes", href: "/products/shoes" },
+  { label: "Shorts", collection: "Shorts", href: "/products/shorts" },
+  { label: "Stand Bags", collection: "Stand Bags", href: "/products/stand-bags" },
+  { label: "Umbrella", collection: "Umbrella", href: "/products/umbrella" },
+  { label: "Vest", collection: "Vest", href: "/products/vest" },
+  { label: "Women Skirts", collection: "WOMEN SKIRT", href: "/products/women-skirts" },
+  { label: "Women Shirts", collection: "Women Shirts", href: "/products/women-shirts" },
+];
 
 interface Product {
-  id: string;
+  id: number;
   name: string;
-  description: string;
-  price: string;
-  category: string;
-  subcategory: string;
-  type: string;
-  hexcode: string[];
-  colors: string[];
-  status: string;
+  collection: string;
   images: string[];
-  sizes: string[];
-  material: string[];
 }
 
-const allProducts = productsData as Product[];
-const categories = ["all", "men", "women", "kids", "accessories", "bags"];
+const productList = (productsData as Product[]).sort(
+  (a, b) => Number(b.id) - Number(a.id)
+);
+
+const productImages = import.meta.glob(
+  "/src/assets/products/**/*.{png,jpg,jpeg,webp}",
+  {
+    eager: true,
+    import: "default",
+  }
+) as Record<string, string>;
+
+const normalizeCollection = (value: string) =>
+  value.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+const collectionsWithoutProductFolders = [
+  "CLUB COVERS",
+  "EFMSAM",
+  "EFWSAM",
+];
+
+const getCollectionImage = (collectionName: string): string => {
+  const normalizedName = normalizeCollection(collectionName);
+
+  // Collections with images directly inside their collection folders
+  if (
+    collectionsWithoutProductFolders.some(
+      (name) => normalizeCollection(name) === normalizedName
+    )
+  ) {
+    const matchingImages = Object.entries(productImages)
+      .filter(([path]) => {
+        const normalizedPath = path.toLowerCase();
+
+        const folderPath = `/products/${collectionName.toLowerCase()}/`;
+
+        // Only include numbered image files directly inside the folder
+        return (
+          normalizedPath.includes(folderPath) &&
+          new RegExp(
+            `/${collectionName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}/\\d+\\.(png|jpg|jpeg|webp)$`,
+            "i"
+          ).test(path)
+        );
+      })
+      .sort((a, b) => {
+        const getNumber = (path: string) =>
+          Number(path.match(/\/(\d+)\.(png|jpg|jpeg|webp)$/i)?.[1] || 0);
+
+        return getNumber(b[0]) - getNumber(a[0]);
+      });
+
+    return matchingImages[0]?.[1] || "";
+  }
+
+  // Collections with named product folders
+  const latestProduct = productList
+    .filter(
+      (product) =>
+        normalizeCollection(product.collection) === normalizedName &&
+        product.images?.length > 0
+    )
+    .sort((a, b) => Number(b.id) - Number(a.id))[0];
+
+  if (!latestProduct) return "";
+
+  const imagePath = `/src/assets/products/${latestProduct.collection}/${latestProduct.name}/${latestProduct.images[0]}`;
+
+  return productImages[imagePath] || "";
+};
 
 const Products = () => {
-  const [searchParams, setSearchParams] = useSearchParams();
-  const activeCategory = searchParams.get("category") || "all";
-
-  const filtered = activeCategory === "all"
-    ? allProducts
-    : allProducts.filter((p) => p.category === activeCategory);
-
   return (
     <div className="min-h-screen bg-background">
       <Header />
+
       <main className="pt-24">
-        <section className="px-6 py-12 max-w-[1400px] mx-auto">
-          <h1 className="font-heading text-4xl text-center mb-2">All Products</h1>
-          <p className="text-center text-sm font-body text-muted-foreground tracking-widest uppercase mb-10">
-            {activeCategory === "all" ? "Browse our full collection" : activeCategory}
-          </p>
+        <section className="mx-auto max-w-[1400px] px-6 py-16 md:py-20">
 
-          {/* Category Filter */}
-          <div className="flex flex-wrap justify-center gap-3 mb-12">
-            {categories.map((cat) => (
-              <button
-                key={cat}
-                onClick={() => setSearchParams(cat === "all" ? {} : { category: cat })}
-                className={`px-5 py-2 text-xs font-body tracking-widest uppercase border transition-colors ${
-                  activeCategory === cat
-                    ? "bg-foreground text-background border-foreground"
-                    : "border-border hover:bg-secondary"
-                }`}
-              >
-                {cat}
-              </button>
-            ))}
+          {/* Page Heading */}
+          <div className="mb-12 text-center">
+            <h1 className="font-heading text-4xl md:text-5xl">
+              Collections
+            </h1>
+
+            <p className="mt-3 text-sm font-body tracking-widest uppercase text-muted-foreground">
+              Explore Our Collections
+            </p>
           </div>
 
-          {/* Product Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-            {filtered.map((product) => (
-              <Link to={`/products/${product.id}`} key={product.id} className="group block">
-                <div className="relative overflow-hidden bg-white aspect-square">
-                  <img
-                    src={imageMap[product.images[0]]}
-                    alt={product.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                  <button
-                    className="absolute top-3 right-3 text-muted-foreground hover:text-foreground transition-colors"
-                    aria-label="Add to wishlist"
-                    onClick={(e) => e.preventDefault()}
+          {/* Collections Grid */}
+          <div className="grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-4">
+            {collections.map((collection) => {
+              const collectionImage = getCollectionImage(collection.collection);
+
+              return (
+                <Link
+                  key={collection.href}
+                  to={collection.href}
+                  className="group block"
+                >
+                  {/* Collection Image */}
+                  <div
+                    className="aspect-square overflow-hidden bg-cover bg-center p-4 md:p-6"
+                    style={{ backgroundImage: `url(${productBackground})` }}
                   >
-                    <Heart size={18} />
-                  </button>
-                  {product.hexcode.length > 1 && (
-                    <div className="absolute bottom-3 left-3 flex gap-1">
-                      {product.hexcode.slice(0, 4).map((hex, i) => (
-                        <span
-                          key={i}
-                          className="w-4 h-4 rounded-full border border-border"
-                          style={{ backgroundColor: hex }}
-                        />
-                      ))}
-                    </div>
-                  )}
-                </div>
-                {product.status === "Trends" && (
-                  <p className="mt-3 text-xs font-body tracking-widest uppercase text-muted-foreground">NEW</p>
-                )}
-                <p className="mt-1 text-sm font-body">{product.name}</p>
-              </Link>
-            ))}
+                    {collectionImage && (
+                      <img
+                        src={collectionImage}
+                        alt={collection.label}
+                        loading="lazy"
+                        className="h-full w-full object-contain transition-transform duration-500 group-hover:scale-105"
+                      />
+                    )}
+                  </div>
+
+                  {/* Collection Name */}
+                  <div className="flex items-center justify-between py-3">
+                    <h2 className="text-sm font-body font-medium tracking-wide md:text-base">
+                      {collection.label}
+                    </h2>
+
+                    <span className="transition-transform duration-300 group-hover:translate-x-1">
+                      →
+                    </span>
+                  </div>
+                </Link>
+              );
+            })}
           </div>
 
-          {filtered.length === 0 && (
-            <p className="text-center font-body text-muted-foreground py-20">No products found in this category.</p>
-          )}
         </section>
       </main>
+
       <Footer />
     </div>
   );

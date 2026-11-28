@@ -1,3 +1,4 @@
+
 import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Menu, Search, X, ChevronRight } from "lucide-react";
@@ -5,25 +6,32 @@ import { useIsMobile } from "@/hooks/use-mobile";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import productsData from "@/data/products.json";
 import logo from "@/assets/logo/kng.svg";
-import logoDark from "@/assets/logo/kng-dark.svg";
-
+import logoDark from "@/assets/logo/kng-black.svg";
 
 const menuItems = [
-  { label: "Men", href: "/products?category=men" },
-  { label: "Women", href: "/products?category=women" },
-  { label: "Kids", href: "/products?category=kids" },
-  { label: "Families", href: "/products?category=families" },
-  { label: "Bags and Pouches", href: "/products?category=bags" },
-  { label: "Golf Bags", href: "/products?category=golf-bags" },
-  { label: "Accessories", href: "/products?category=accessories" },
-  { label: "Gifts", href: "/products?category=gifts" },
-  { label: "Customized", href: "/products?category=customized" },
-  { label: "Casual", href: "/products?category=casual" },
-  { label: "Innerwear", href: "/products?category=innerwear" },
+  { label: "E-Series", href: "/products/e-series" },
+  { label: "EFMSAM", href: "/products/efmsam" },
+  { label: "F-Series", href: "/products/f-series" },
+  { label: "EFWSAM", href: "/products/efwsam" },
+  { label: "Womans", href: "/products/women-shirts" },
+  { label: "Womans Skirt", href: "/products/women-skirts" },
+  { label: "Pants", href: "/products/pants" },
+  { label: "Shorts", href: "/products/shorts" },
+  { label: "Vest", href: "/products/vest" },
+  { label: "Kids", href: "/products/kids" },
+  { label: "Arm Sleeves", href: "/products/arm-sleeves" },
+  { label: "Belt", href: "/products/belt" },
+  { label: "Caps", href: "/products/caps" },
+  { label: "Club Covers", href: "/products/club-covers" },
+  { label: "Gloves", href: "/products/gloves" },
+  { label: "Boston Bags", href: "/products/golf-bags" },
+  { label: "Pouch", href: "/products/pouch" },
+  { label: "Shoes", href: "/products/shoes" },
+  { label: "Stand Bags", href: "/products/stand-bags" },
+  { label: "Umbrella", href: "/products/umbrella" },
   { label: "About Us", href: "/about" },
   { label: "Contact Us", href: "/contact" },
 ];
-
 
 const imageModules = import.meta.glob(
   "@/assets/images/products/*",
@@ -38,10 +46,10 @@ Object.entries(imageModules).forEach(([path, url]) => {
 });
 
 const MenuList = ({ onClose }: { onClose: () => void }) => (
-  <nav className="flex-1 overflow-y-auto px-6 py-4">
+  <nav className="flex-1 min-h-0 overflow-y-auto overscroll-contain py-4">
     <ul>
       {menuItems.map((item) => (
-        <li key={item.label}>
+        <li key={item.label} className="border-b border-border px-4">
           <Link
             to={item.href}
             className="flex items-center justify-between py-4 text-sm font-body tracking-widest uppercase hover:text-muted-foreground transition-colors"
@@ -61,6 +69,9 @@ const Header = () => {
   const [searchOpen, setSearchOpen] = useState(false);
   const [query, setQuery] = useState("");
   const [isScrolled, setIsScrolled] = useState(false);
+  const [activeSectionTitle, setActiveSectionTitle] = useState<string | null>(
+    null
+  );
 
   const inputRef = useRef<HTMLInputElement>(null);
   const location = useLocation();
@@ -90,6 +101,76 @@ const Header = () => {
       window.removeEventListener("scroll", handleScroll);
     };
   }, []);
+
+  // Detect active homepage sections with a header title.
+  useEffect(() => {
+    if (!isHomePage) {
+      setActiveSectionTitle(null);
+      return;
+    }
+
+    const sections = document.querySelectorAll<HTMLElement>(
+      "[data-header-title]"
+    );
+
+    const updateActiveSection = () => {
+      // Always show the default logo at the top of the homepage.
+      if (window.scrollY <= 20) {
+        setActiveSectionTitle(null);
+        return;
+      }
+
+      const viewportCenter = window.innerHeight * 0.5;
+
+      // Find the titled section currently covering the viewport center.
+      const activeSection = Array.from(sections)
+        .filter((section) => {
+          const rect = section.getBoundingClientRect();
+
+          return (
+            rect.top <= viewportCenter &&
+            rect.bottom >= viewportCenter
+          );
+        })
+        .sort((a, b) => {
+          const rectA = a.getBoundingClientRect();
+          const rectB = b.getBoundingClientRect();
+
+          return (
+            Math.abs(rectA.top - viewportCenter) -
+            Math.abs(rectB.top - viewportCenter)
+          );
+        })[0];
+
+      // Restore the logo when no titled section is active.
+      setActiveSectionTitle(
+        activeSection?.getAttribute("data-header-title") || null
+      );
+    };
+
+    const observer = new IntersectionObserver(
+      updateActiveSection,
+      {
+        root: null,
+        rootMargin: "-45% 0px -45% 0px",
+        threshold: 0,
+      }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+
+    window.addEventListener("scroll", updateActiveSection, {
+      passive: true,
+    });
+
+    // Set the initial state.
+    updateActiveSection();
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", updateActiveSection);
+    };
+  }, [isHomePage]);
 
   // Focus the search input when the search overlay opens.
   useEffect(() => {
@@ -140,6 +221,7 @@ const Header = () => {
   useEffect(() => {
     if (!isHomePage) {
       setIsScrolled(true);
+      setActiveSectionTitle(null);
     } else {
       setIsScrolled(window.scrollY > 20);
     }
@@ -172,7 +254,7 @@ const Header = () => {
 
                 <SheetContent
                   side="left"
-                  className="z-[110] w-[400px] p-0 pt-6 bg-background"
+                  className="z-[110] w-[400px] p-0 pt-6 bg-background flex flex-col h-full overflow-hidden"
                 >
                   <div className="px-6 pb-4">
                     <Link to="/" onClick={() => setMenuOpen(false)}>
@@ -201,16 +283,25 @@ const Header = () => {
             )}
           </div>
 
-          {/* Centered logo and brand name */}
+          {/* Centered logo / active section title */}
           <Link
             to="/"
-            className="flex items-center gap-2 absolute left-1/2 -translate-x-1/2"
+            className="flex items-center justify-center absolute left-1/2 -translate-x-1/2 max-w-[60%] transition-all duration-300"
           >
-            <img
-              src={activeLogo}
-              alt="K&G"
-              className="h-80 w-80 object-contain transition-opacity duration-200"
-            />
+            {isHomePage && activeSectionTitle ? (
+              <span
+                key={activeSectionTitle}
+                className={`font-heading text-sm md:text-lg font-semibold tracking-widest uppercase text-center transition-all duration-300 ${headerTextColor}`}
+              >
+                {activeSectionTitle}
+              </span>
+            ) : (
+              <img
+                src={activeLogo}
+                alt="K&G"
+                className="h-20 w-20 object-contain transition-opacity duration-200"
+              />
+            )}
           </Link>
 
           {/* Search button */}
@@ -227,15 +318,14 @@ const Header = () => {
         </div>
       </header>
 
-      {/* Mobile full-screen menu overlay */}
       {isMobile && menuOpen && (
-        <div className="fixed inset-0 z-[110] bg-background animate-fade-in flex flex-col overflow-y-auto">
-          <div className="flex h-[72px] shrink-0 items-center justify-between border-b px-6">
+        <div className="fixed inset-0 z-[110] bg-background animate-fade-in flex flex-col overflow-hidden">
+          <div className="flex h-[90px] shrink-0 items-center justify-between border-b px-6">
             <Link to="/" onClick={() => setMenuOpen(false)}>
               <img
                 src={logoDark}
                 alt="K&G"
-                className="h-20 w-auto object-contain"
+                className="h-16 md:h-24 w-auto object-contain"
               />
             </Link>
 

@@ -1,0 +1,992 @@
+[
+  {
+    "id": 1,
+    "name": "FK5",
+    "category": "ARM SLEEVES",
+    "images": [
+      "FK5.png"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "EJ1",
+    "category": "BELTS",
+    "images": [
+      "EJ1.png"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "EJ4",
+    "category": "BELTS",
+    "images": [
+      "EJ4.png"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "EJ5",
+    "category": "BELTS",
+    "images": [
+      "EJ5.png"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "EJ6",
+    "category": "BELTS",
+    "images": [
+      "EJ6.png"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "EA6",
+    "category": "CAPS",
+    "images": [
+      "EA6.png"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "EA7",
+    "category": "CAPS",
+    "images": [
+      "EA7.png"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "EA9",
+    "category": "CAPS",
+    "images": [
+      "EA9.png"
+    ],
+    "sizes": [
+      "FS"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "EA10",
+    "category": "CAPS",
+    "images": [
+      "EA10.png"
+    ],
+    "sizes": [
+      "FS"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "EA12",
+    "category": "CAPS",
+    "images": [
+      "EA12.png"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "EA16",
+    "category": "CAPS",
+    "images": [
+      "EA16.png"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "EB3",
+    "category": "CAPS",
+    "images": [
+      "EB3.png"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "EB4",
+    "category": "CAPS",
+    "images": [
+      "EB4.png"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "EC2",
+    "category": "CAPS",
+    "images": [
+      "EC2.png"
+    ],
+    "sizes": [
+      "FS"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "FA2",
+    "category": "CAPS",
+    "images": [
+      "FA2.png"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "FA101",
+    "category": "CAPS",
+    "images": [
+      "FA101.png"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "FA501",
+    "category": "CAPS",
+    "images": [
+      "FA501.png"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "EF51",
+    "category": "E-SERIES",
+    "images": [
+      "EF51.png"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "EF59",
+    "category": "E-SERIES",
+    "images": [
+      "EF59.png"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "EF61",
+    "category": "E-SERIES",
+    "images": [
+      "EF61.png"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "EF67",
+    "category": "E-SERIES",
+    "images": [
+      "EF67.png"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "EF68",
+    "category": "E-SERIES",
+    "images": [
+      "EF68.png"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "EF74",
+    "category": "E-SERIES",
+    "images": [
+      "EF74.png"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "EF75",
+    "category": "E-SERIES",
+    "images": [
+      "EF75.png"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "EF76",
+    "category": "E-SERIES",
+    "images": [
+      "EF76.png"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "EF77",
+    "category": "E-SERIES",
+    "images": [
+      "EF77.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "EF83",
+    "category": "E-SERIES",
+    "images": [
+      "EF83.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "EF85",
+    "category": "E-SERIES",
+    "images": [
+      "EF85.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "EF87",
+    "category": "E-SERIES",
+    "images": [
+      "EF87.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "EF88",
+    "category": "E-SERIES",
+    "images": [
+      "EF88.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "EF90",
+    "category": "E-SERIES",
+    "images": [
+      "EF90.png"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "EF94",
+    "category": "E-SERIES",
+    "images": [
+      "EF94-1.png",
+      "EF94-2.png",
+      "EF94-3.png"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "EF95",
+    "category": "E-SERIES",
+    "images": [
+      "EF95-1.png",
+      "EF95-2.png",
+      "EF95-3.png",
+      "EF95-4.png"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "EF96",
+    "category": "E-SERIES",
+    "images": [
+      "EF96.png"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "EF97",
+    "category": "E-SERIES",
+    "images": [
+      "EF97.png"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "EF99",
+    "category": "E-SERIES",
+    "images": [
+      "EF99.png"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "EF101",
+    "category": "E-SERIES",
+    "images": [
+      "EF101.png"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "EF102",
+    "category": "E-SERIES",
+    "images": [
+      "EF102.png"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "EF103",
+    "category": "E-SERIES",
+    "images": [
+      "EF103.png"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "EF104",
+    "category": "E-SERIES",
+    "images": [
+      "EF104.png"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "EF106",
+    "category": "E-SERIES",
+    "images": [
+      "EF106.png"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "EF107",
+    "category": "E-SERIES",
+    "images": [
+      "EF107.png"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "EF108",
+    "category": "E-SERIES",
+    "images": [
+      "EF108.png"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "EF111",
+    "category": "E-SERIES",
+    "images": [
+      "EF111.png"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "EF115",
+    "category": "E-SERIES",
+    "images": [
+      "EF115.png"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "EF116",
+    "category": "E-SERIES",
+    "images": [
+      "EF116.png"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "EF117",
+    "category": "E-SERIES",
+    "images": [
+      "EF117.png"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "EF121",
+    "category": "E-SERIES",
+    "images": [
+      "EF121.png"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "EF122",
+    "category": "E-SERIES",
+    "images": [
+      "EF122.png"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "EF123",
+    "category": "E-SERIES",
+    "images": [
+      "EF123.png"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "FF302",
+    "category": "F-SERIES",
+    "images": [
+      "FF302.png"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "FF303",
+    "category": "F-SERIES",
+    "images": [
+      "FF303.png"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "FF306",
+    "category": "F-SERIES",
+    "images": [
+      "FF306.png"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "FF307",
+    "category": "F-SERIES",
+    "images": [
+      "FF307.png"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "FF309",
+    "category": "F-SERIES",
+    "images": [
+      "FF309.png"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "FF313",
+    "category": "F-SERIES",
+    "images": [
+      "FF313.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "FF314",
+    "category": "F-SERIES",
+    "images": [
+      "FF314.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "FF316",
+    "category": "F-SERIES",
+    "images": [
+      "FF316.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "FF318",
+    "category": "F-SERIES",
+    "images": [
+      "FF318.png"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "FF319",
+    "category": "F-SERIES",
+    "images": [
+      "FF319.png"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "FF320",
+    "category": "F-SERIES",
+    "images": [
+      "FF320.png"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "FF321",
+    "category": "F-SERIES",
+    "images": [
+      "FF321.png"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "FF322",
+    "category": "F-SERIES",
+    "images": [
+      "FF322.png"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "FF323",
+    "category": "F-SERIES",
+    "images": [
+      "FF323.png"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "FFW3",
+    "category": "F-SERIES",
+    "images": [
+      "FFW3.png"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "EL4",
+    "category": "GLOVES",
+    "images": [
+      "EL4.png"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "EL5",
+    "category": "GLOVES",
+    "images": [
+      "EL5.png"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "EU21",
+    "category": "GOLF BAGS",
+    "images": [
+      "EU21.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "EU22",
+    "category": "GOLF BAGS",
+    "images": [
+      "EU22.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "EU23",
+    "category": "GOLF BAGS",
+    "images": [
+      "EU23.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "EU24",
+    "category": "GOLF BAGS",
+    "images": [
+      "EU24.png"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "EFK5",
+    "category": "KIDS",
+    "images": [
+      "EFK5.png"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "EFK6",
+    "category": "KIDS",
+    "images": [
+      "EFK6.png"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "EFK7",
+    "category": "KIDS",
+    "images": [
+      "EFK7.png"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "EFK9",
+    "category": "KIDS",
+    "images": [
+      "EFK9.png"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "KNG2",
+    "category": "KIDS",
+    "images": [
+      "KNG2.png"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "KNG4",
+    "category": "KIDS",
+    "images": [
+      "KNG4.png"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "KNG5",
+    "category": "KIDS",
+    "images": [
+      "KNG5.png"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "EN5",
+    "category": "PANTS",
+    "images": [
+      "EN5.png"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "EN7",
+    "category": "PANTS",
+    "images": [
+      "EN7.png"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "EN12",
+    "category": "PANTS",
+    "images": [
+      "EN12.png"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "EN14",
+    "category": "PANTS",
+    "images": [
+      "EN14.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "XXXL"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "EN16",
+    "category": "PANTS",
+    "images": [
+      "EN16.png"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "EN22",
+    "category": "PANTS",
+    "images": [
+      "EN22.png"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "EW17",
+    "category": "Pouch",
+    "images": [
+      "EW17.png"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "EW18",
+    "category": "Pouch",
+    "images": [
+      "EW18.png"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "EW23",
+    "category": "Pouch",
+    "images": [
+      "EW23.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "EW24",
+    "category": "Pouch",
+    "images": [
+      "EW24.png"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "EM2",
+    "category": "SHORTS",
+    "images": [
+      "EM2.png"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "EM4",
+    "category": "SHORTS",
+    "images": [
+      "EM4.png"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "EM5",
+    "category": "SHORTS",
+    "images": [
+      "EM5.png"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "EM6",
+    "category": "SHORTS",
+    "images": [
+      "EM6.png"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "EM7",
+    "category": "SHORTS",
+    "images": [
+      "EM7.png"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "ER1",
+    "category": "STAND BAGS",
+    "images": [
+      "ER1.png"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "ES3",
+    "category": "Stand bags",
+    "images": [
+      "ES3.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "ET5",
+    "category": "Stand bags",
+    "images": [
+      "ET5.png"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "ET6",
+    "category": "Stand bags",
+    "images": [
+      "ET6.png"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "FS1",
+    "category": "Stand bags",
+    "images": [
+      "FS1.png"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "EV4",
+    "category": "UMBRELLA",
+    "images": [
+      "EV4.png"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "EV5",
+    "category": "UMBRELLA",
+    "images": [
+      "EV5.png"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "EV11",
+    "category": "UMBRELLA",
+    "images": [
+      "EV11.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "EV12",
+    "category": "UMBRELLA",
+    "images": [
+      "EV12.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "EV13",
+    "category": "UMBRELLA",
+    "images": [
+      "EV13.png"
+    ],
+    "sizes": [
+      "NA"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "EFW2",
+    "category": "WOMEN",
+    "images": [
+      "EFW2.png"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "EFW3",
+    "category": "WOMEN",
+    "images": [
+      "EFW3.png"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "EFW4",
+    "category": "WOMEN",
+    "images": [
+      "EFW4.png"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "EFW6",
+    "category": "WOMEN",
+    "images": [
+      "EFW6.png"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "EFW8",
+    "category": "WOMEN",
+    "images": [
+      "EFW8.png"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "FFW2",
+    "category": "WOMEN",
+    "images": [
+      "FFW2.png"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "WEM2",
+    "category": "WOMEN",
+    "images": [
+      "WEM2.png"
+    ]
+  }
+]

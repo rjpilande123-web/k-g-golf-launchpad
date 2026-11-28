@@ -8,6 +8,7 @@ import AboutUs from "./pages/AboutUs";
 import ContactUs from "./pages/ContactUs";
 import Products from "./pages/Products";
 import ProductDetail from "./pages/ProductDetail";
+import CollectionProducts from "./pages/CollectionProducts";
 import FAQs from "./pages/FAQs";
 import TermsAndConditions from "./pages/TermsAndConditions";
 import NotFound from "./pages/NotFound";
@@ -25,6 +26,7 @@ const App = () => (
           <Route path="/about" element={<AboutUs />} />
           <Route path="/contact" element={<ContactUs />} />
           <Route path="/products" element={<Products />} />
+          <Route path="/products/:collections" element={<CollectionProducts />} />
           <Route path="/products/:id" element={<ProductDetail />} />
           <Route path="/faqs" element={<FAQs />} />
           <Route path="/terms" element={<TermsAndConditions />} />

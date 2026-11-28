@@ -3,101 +3,195 @@ import CategoryGrid, { mainCategories } from "@/components/CategoryGrid";
 import { ProductRow } from "@/components/FeaturedProducts";
 import ServicesSection from "@/components/ServicesSection";
 import Footer from "@/components/Footer";
-import kngBall from "@/assets/images/kng-golfball.png";
-import kngBallMobile from "@/assets/images/kng-ball-mobile.jpg";
 import ImageCarousel from "@/components/ImageCarousel";
+import menImage from "@/assets/collections/men.png";
+import womenImage from "@/assets/collections/women.png";
+import kidsImage from "@/assets/collections/kids.png";
+import standBagsImage from "@/assets/collections/stand-bags.png";
+import bostonBagsImage from "@/assets/collections/boston-bags.png";
+import accessoriesImage from "@/assets/collections/accessories.png";
+import { Link } from "react-router-dom";
+import VideoSection from "@/components/VideoSection";
+import CollectionSection, {CollectionProduct} from "@/components/CollectionSection";
+import productList from "@/data/productlist.json";
+import CollectionGrid from "@/components/CollectionGrid";
+import feature1 from "@/assets/images/feature-1.png";
+import feature2 from "@/assets/images/feature-2.png";
+import showcaseImage from "@/assets/images/showcase.png";
+import kngCalligraphy from "@/assets/images/k&g-calligraphy.png";
+import fieldBackground from "@/assets/images/field-background.png";
+
+const collectionList = [
+  {
+    name: "Men's",
+    href: "/products/e-series",
+    image: menImage,
+  },
+  {
+    name: "Women's",
+    href: "/products/women-shirts",
+    image: womenImage,
+  },
+  {
+    name: "Kids",
+    href: "/products/kids",
+    image: kidsImage,
+  },
+  {
+    name: "Stand Bags",
+    href: "/products/stand-bags",
+    image: standBagsImage,
+  },
+  {
+    name: "Boston Bags",
+    href: "/products/golf-bags",
+    image: bostonBagsImage,
+  },
+  {
+    name: "Accessories",
+    href: "/products/arm-sleeves",
+    image: accessoriesImage,
+  },
+];
+
+const productImages = import.meta.glob(
+  "/src/assets/products/**/*.{png,jpg,jpeg,webp}",
+  {
+    eager: true,
+    import: "default",
+  }
+) as Record<string, string>;
+
+const getProductImages = (
+  collectionName: string,
+  productName: string,
+  images: string[]
+): string[] => {
+  return images.map((image) => {
+    const path = `/src/assets/products/${collectionName}/${productName}/${image}`;
+
+    return productImages[path] || "";
+  });
+};
+
+const getCollectionProducts = (
+  collectionName: string,
+  limit: number = 8
+): CollectionProduct[] => {
+  return productList
+    .filter(
+      (product) =>
+        product.collection.trim().toUpperCase() ===
+        collectionName.trim().toUpperCase()
+    )
+    .sort((a, b) => b.id - a.id)
+    .slice(0, limit)
+    .map((product) => ({
+      id: product.id.toString(),
+      name: product.name,
+      images: getProductImages(
+        product.collection,
+        product.name,
+        product.images
+      ),
+      colors: product.colors,
+    }));
+};
 
 const Index = () => {
+
+  const eSeriesCollectionList = getCollectionProducts("E-SERIES");
+  const womenShirtsCollectionList = getCollectionProducts("WOMEN SHIRTS");
+  const golfBagsCollectionList = getCollectionProducts("GOLF BAGS");
+
   return (
     <div className="min-h-screen bg-background">
       <main>
         <HeroSection />
 
-        <section className="w-full px-6 py-16 md:py-24 text-center bg-white">
-          <div className="mx-auto max-w-3xl space-y-4">
-            <h2 className="text-2xl md:text-5xl font-bold tracking-tight">
-              Essentials for Your Game &amp; Style
-            </h2>
-
-            <p className="mx-auto max-w-3xl text-base md:text-2xl text-muted-foreground leading-relaxed">
+        <CollectionGrid
+          headerTitle="Collections"
+          title="Essentials for Your Game & Style"
+          subtitle={
+            <>
               Golf apparels that combine style and performance, keeping
+              <br className="hidden md:block" />
               you comfortable and ready for every game.
-            </p>
-          </div>
-        </section>
-
-        <section
-          className="w-full min-h-screen bg-cover bg-center bg-no-repeat md:hidden"
-          style={{
-            backgroundImage: `url(${kngBallMobile})`,
-          }}
-          aria-label="K&G golf apparel background"
+            </>
+          }
+          collections={collectionList}
         />
 
-        <section
-          className="hidden w-full min-h-screen md:min-h-[1000px] bg-cover bg-center bg-no-repeat md:block"
-          style={{
-            backgroundImage: `url(${kngBall})`,
-          }}
-          aria-label="K&G golf apparel background"
+        <VideoSection />
+
+        <CollectionSection
+          headerTitle="E-Series"
+          title="Men"
+          subtitle="E-Series 2026"
+          products={eSeriesCollectionList}
         />
 
-        
-        <section className="w-full bg-white px-6 py-16 md:py-24">
-          <div className="mx-auto max-w-5xl text-center space-y-6">
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tight">
-              Functional &amp; Stylish
-            </h2>
-
-            {/* Desktop description */}
-            <p className="hidden md:block mx-auto max-w-3xl text-lg md:text-2xl text-muted-foreground leading-relaxed">
-              Golf apparels that combine style and performance, keeping
-              you comfortable and ready for every game.
-            </p>
-
-            {/* Mobile description */}
-            <p className="md:hidden mx-auto max-w-md text-base text-muted-foreground leading-relaxed">
-              Discover style and performance that keeps you
-              comfortable and on the go.
-            </p>
-
-            <div className="flex flex-col sm:flex-row justify-center items-center gap-4 pt-4">
-              <a
-                href="/products"
-                className="inline-flex items-center justify-center w-full sm:w-auto min-w-[160px] px-8 py-3 rounded-full border border-black bg-transparent text-black font-semibold transition-colors duration-300 hover:bg-black hover:text-white"
-              >
-                Discover
-              </a>
-
-              <a
-                href="/contact"
-                className="inline-flex items-center justify-center w-full sm:w-auto min-w-[160px] px-8 py-3 rounded-full border border-black bg-transparent text-black font-semibold transition-colors duration-300 hover:bg-black hover:text-white"
-              >
-                Contact Us
-              </a>
-            </div>
-          </div>
+        {/* Featured Image */}
+        <section className="w-full h-[60vh] md:h-[100vh] overflow-hidden bg-white">
+          <img
+            src={feature2}
+            alt="Featured image"
+            loading="lazy"
+            className="w-full h-full object-cover object-center"
+          />
         </section>
 
+        <CollectionSection
+          headerTitle="Women"
+          title="Women"
+          subtitle="Women's Collection 2026"
+          products={womenShirtsCollectionList}
+        />
 
-        <ImageCarousel />
+        {/* Showcase Image */}
+        <section className="w-full h-[60vh] md:h-[100vh] overflow-hidden bg-white">
+          <img
+            src={showcaseImage}
+            alt="Golf collection showcase"
+            loading="lazy"
+            className="w-full h-full object-cover object-center"
+          />
+        </section>
 
-        {/* Shop by Category */}
-        {/* <CategoryGrid title="Explore Our Collections" categories={mainCategories} />
-        <div className="w-full h-screen bg-secondary"></div> */}
+        <CollectionSection
+          headerTitle="Boston Bags"
+          title="Golf Bags"
+          subtitle="Boston Bags"
+          products={golfBagsCollectionList}
+        />
 
-        {/* Apparel Highlights */}
-        {/* <ProductRow title="New This Season" subtitle="Apparel" category="men" />
-        <div className="w-full h-screen bg-secondary"></div> */}
 
-        {/* Accessories Highlights */}
-        {/* <ProductRow title="Complete Your Look" subtitle="Accessories" category="accessories" />
-        <div className="w-full h-screen bg-secondary"></div> */}
+        {/* K&G Collection Showcase */}
+        <section
+          className="relative flex min-h-[700px] w-full flex-col items-center justify-between overflow-hidden bg-cover bg-center bg-no-repeat px-6 py-12 md:min-h-screen md:py-16"
+          style={{
+            backgroundImage: `url(${fieldBackground})`,
+          }}
+          aria-label="K&G golf apparel collection"
+        >
+          {/* K&G Calligraphy */}
+          <div className="flex flex-1 w-full items-center justify-center">
+            <img
+              src={kngCalligraphy}
+              alt="K&G"
+              loading="lazy"
+              className="w-full max-w-3xl object-contain"
+            />
+          </div>
 
-        {/* Bags Highlights */}
-        {/* <ProductRow title="Carry in Style" subtitle="Bags" category="bags" /> */}
-
-        {/* <ServicesSection /> */}
+          {/* CTA Button */}
+          <a
+            href="/products"
+            className="rounded-full border border-white/70 bg-white/70 px-8 py-3 text-sm capitalize tracking-widest text-black backdrop-blur-sm transition-all duration-300 hover:bg-white/95 md:px-10 md:py-4 md:text-lg"
+          >
+            Discover the Collection
+          </a>
+        </section>
       </main>
       <Footer />
     </div>
